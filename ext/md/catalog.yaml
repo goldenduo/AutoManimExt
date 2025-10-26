@@ -1,0 +1,198 @@
+file: /Users/duoduo/AutoManimSpartTTS/ext/books/book.pdf
+page_count: 440
+toc:
+- level: 1
+  title: Table of Contents
+  page: 3
+- level: 1
+  title: Preface
+  page: 5
+- level: 1
+  title: 1 Vectors and Matrices
+  page: 11
+- level: 2
+  title: 1.1 Vectors and Linear Combinations
+  page: 12
+- level: 2
+  title: 1.2 Lengths and Angles from Dot Products
+  page: 19
+- level: 2
+  title: 1.3 Matrices and Their Column Spaces
+  page: 28
+- level: 2
+  title: 1.4 Matrix Multiplication AB and CR
+  page: 37
+- level: 1
+  title: 2 Solving Linear Equations Ax = b
+  page: 49
+- level: 2
+  title: 2.1 Elimination and Back Substitution
+  page: 50
+- level: 2
+  title: 2.2 Elimination Matrices and Inverse Matrices
+  page: 59
+- level: 2
+  title: 2.3 Matrix Computationsand A = LU
+  page: 67
+- level: 2
+  title: 2.4 Permutations and Transposes
+  page: 74
+- level: 2
+  title: 2.5 Derivatives and Finite Difference Matrices
+  page: 84
+- level: 1
+  title: 3 The Four Fundamental Subspaces
+  page: 94
+- level: 2
+  title: 3.1 Vector Spaces and Subspaces
+  page: 95
+- level: 2
+  title: '3.2 Computing the Nullspace by Elimination: A = CR'
+  page: 103
+- level: 2
+  title: 3.3 The Complete Solutionto Ax = b
+  page: 114
+- level: 2
+  title: 3.4 Independence, Basis, and Dimension
+  page: 125
+- level: 2
+  title: 3.5 Dimensions of the Four Subspaces
+  page: 139
+- level: 1
+  title: 4 Orthogonality
+  page: 153
+- level: 2
+  title: 4.1 Orthogonality of Vectors and Subspaces
+  page: 154
+- level: 2
+  title: 4.2 Projections onto Lines and Subspaces
+  page: 161
+- level: 2
+  title: 4.3 Least Squares Approximations
+  page: 173
+- level: 2
+  title: 4.4 Orthonormal Bases and Gram-Schmidt
+  page: 186
+- level: 2
+  title: 4.5 The Pseudoinverse of a Matrix
+  page: 200
+- level: 1
+  title: 5 Determinants
+  page: 208
+- level: 2
+  title: 5.1 3 by 3 Determinants and Cofactors
+  page: 209
+- level: 2
+  title: 5.2 Computing and Using Determinants
+  page: 215
+- level: 2
+  title: 5.3 Areas and Volumes by Determinants
+  page: 221
+- level: 1
+  title: 6 Eigenvalues and Eigenvectors
+  page: 226
+- level: 2
+  title: '6.1 Introduction to Eigenvalues: Ax = λx'
+  page: 227
+- level: 2
+  title: 6.2 Diagonalizing a Matrix
+  page: 242
+- level: 2
+  title: 6.3 Symmetric Positive Definite Matrices
+  page: 256
+- level: 2
+  title: 6.4 Complex Numbers and Vectorsand Matrices
+  page: 272
+- level: 2
+  title: 6.5 Solving Linear Differential Equations
+  page: 280
+- level: 1
+  title: 7 The Singular Value Decomposition (SVD)
+  page: 296
+- level: 2
+  title: 7.1 Singular Values and Singular Vectors
+  page: 297
+- level: 2
+  title: 7.2 Image Processing by Linear Algebra
+  page: 307
+- level: 2
+  title: 7.3 Principal Component Analysis (PCA by the SVD)
+  page: 312
+- level: 1
+  title: 8 Linear Transformations
+  page: 318
+- level: 2
+  title: 8.1 The Idea of a Linear Transformation
+  page: 319
+- level: 2
+  title: 8.2 The Matrix of a Linear Transformation
+  page: 328
+- level: 2
+  title: 8.3 The Search for a Good Basis
+  page: 337
+- level: 1
+  title: 9 Linear Algebra in Optimization
+  page: 345
+- level: 2
+  title: 9.1 Minimizing a Multivariable Function
+  page: 346
+- level: 2
+  title: 9.2 Backpropagation and Stochastic Gradient Descent
+  page: 356
+- level: 2
+  title: 9.3 Constraints, Lagrange Multipliers, Minimum Norms
+  page: 365
+- level: 2
+  title: 9.4 Linear Programming, Game Theory, and Duality
+  page: 374
+- level: 1
+  title: 10 Learning from Data
+  page: 380
+- level: 2
+  title: 10.1 Piecewise Linear Learning Functions
+  page: 382
+- level: 2
+  title: 10.2 Creating and Experimenting
+  page: 391
+- level: 2
+  title: 10.3 Mean, Variance, and Covariance
+  page: 396
+- level: 1
+  title: Appendix 1 The Ranks of AB and A + B
+  page: 410
+- level: 1
+  title: Appendix 2 Matrix Factorizations
+  page: 411
+- level: 1
+  title: Appendix 3 Counting Parameters in the Basic Factorizations
+  page: 413
+- level: 1
+  title: Appendix 4 Codes and Algorithms for Numerical Linear Algebra
+  page: 414
+- level: 1
+  title: Appendix 5 The Jordan Form of a Square Matrix
+  page: 415
+- level: 1
+  title: Appendix 6 Tensors
+  page: 416
+- level: 1
+  title: Appendix 7 The Condition Number of a Matrix Problem
+  page: 417
+- level: 1
+  title: Appendix 8 Markov Matrices and Perron-Frobenius
+  page: 418
+- level: 1
+  title: Appendix 9 Elimination and Factorization
+  page: 420
+- level: 1
+  title: Appendix 10 Computer Graphics
+  page: 423
+- level: 1
+  title: Index of Equations
+  page: 429
+- level: 1
+  title: Index of Notations
+  page: 432
+- level: 1
+  title: Index
+  page: 433

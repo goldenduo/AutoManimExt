@@ -1,0 +1,47 @@
+[
+  {
+    "input_text": "\u4eca\u5929\u6211\u4eec\u6765\u5b66\u4e60\u5706\u7684\u9762\u79ef\u516c\u5f0f",
+    "input_data": {
+      "input_text": "\u4eca\u5929\u6211\u4eec\u6765\u5b66\u4e60\u5706\u7684\u9762\u79ef\u516c\u5f0f",
+      "service": "spark"
+    },
+    "original_audio": "Z:\\Code\\AutoManim\\ext\\spark\\cache\\2593dae4787a563735756fad396e2fcd.mp3",
+    "final_audio": "Z:\\Code\\AutoManim\\ext\\spark\\cache\\2593dae4787a563735756fad396e2fcd.mp3"
+  },
+  {
+    "input_text": "\u9996\u5148\uff0c\u8fd9\u662f\u4e00\u4e2a\u5706",
+    "input_data": {
+      "input_text": "\u9996\u5148\uff0c\u8fd9\u662f\u4e00\u4e2a\u5706",
+      "service": "spark"
+    },
+    "original_audio": "Z:\\Code\\AutoManim\\ext\\spark\\cache\\0619d972d2b926b1af9948381ba6eb80.mp3",
+    "final_audio": "Z:\\Code\\AutoManim\\ext\\spark\\cache\\0619d972d2b926b1af9948381ba6eb80.mp3"
+  },
+  {
+    "input_text": "\u5b83\u7684\u9762\u79ef\u516c\u5f0f\u662f A \u7b49\u4e8e \u03c0 r \u7684\u5e73\u65b9",
+    "input_data": {
+      "input_text": "\u5b83\u7684\u9762\u79ef\u516c\u5f0f\u662f A \u7b49\u4e8e \u03c0 r \u7684\u5e73\u65b9",
+      "service": "spark"
+    },
+    "original_audio": "Z:\\Code\\AutoManim\\ext\\spark\\cache\\ff8496abbb337eaa9b36c402b6247a04.mp3",
+    "final_audio": "Z:\\Code\\AutoManim\\ext\\spark\\cache\\ff8496abbb337eaa9b36c402b6247a04.mp3"
+  },
+  {
+    "input_text": "\u5f53\u534a\u5f84\u4e3a r \u65f6\uff0c\u9762\u79ef\u7b49\u4e8e \u03c0r\u00b2",
+    "input_data": {
+      "input_text": "\u5f53\u534a\u5f84\u4e3a r \u65f6\uff0c\u9762\u79ef\u7b49\u4e8e \u03c0r\u00b2",
+      "service": "spark"
+    },
+    "original_audio": "Z:\\Code\\AutoManim\\ext\\spark\\cache\\fc5bcac9c3decc8fc02373fe40d8b9c1.mp3",
+    "final_audio": "Z:\\Code\\AutoManim\\ext\\spark\\cache\\fc5bcac9c3decc8fc02373fe40d8b9c1.mp3"
+  },
+  {
+    "input_text": "\u8ba9\u6211\u4eec\u8bb0\u4f4f\u8fd9\u4e2a\u91cd\u8981\u7684\u516c\u5f0f",
+    "input_data": {
+      "input_text": "\u8ba9\u6211\u4eec\u8bb0\u4f4f\u8fd9\u4e2a\u91cd\u8981\u7684\u516c\u5f0f",
+      "service": "spark"
+    },
+    "original_audio": "Z:\\Code\\AutoManim\\ext\\spark\\cache\\5cdf8acedd139ccc13b2388538ea74dd.mp3",
+    "final_audio": "Z:\\Code\\AutoManim\\ext\\spark\\cache\\5cdf8acedd139ccc13b2388538ea74dd.mp3"
+  }
+]
